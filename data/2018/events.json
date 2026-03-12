@@ -1,0 +1,384 @@
+{
+  "year": 2018,
+  "title": "10 Years Legacy",
+  "months": {
+    "12": {
+      "name": "December",
+      "rides": 5,
+      "cyclists": 240,
+      "events": [
+        {
+          "name": "Event 5 - 10th Anniversary Celebration",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 4 - Decade Milestone",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Government Recognition",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Legacy Awards",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Community Honor",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "11": {
+      "name": "November",
+      "rides": 4,
+      "cyclists": 160,
+      "events": [
+        {
+          "name": "Event 4 - Achievement Awards",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Community Recognition",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Milestone Celebration",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Legacy Building",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "10": {
+      "name": "October",
+      "rides": 4,
+      "cyclists": 170,
+      "events": [
+        {
+          "name": "Event 4 - Documentation Drive",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - History Recording",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Legacy Project",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Memory Lane",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "09": {
+      "name": "September",
+      "rides": 4,
+      "cyclists": 155,
+      "events": [
+        {
+          "name": "Event 4 - Anniversary September",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Decade Progress",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Legacy Focus",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Milestone Journey",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "08": {
+      "name": "August",
+      "rides": 5,
+      "cyclists": 200,
+      "events": [
+        {
+          "name": "Event 5 - Anniversary Independence",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 4 - Decade Patriotic",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Legacy Freedom",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Government Honor",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Recognition Celebration",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "07": {
+      "name": "July",
+      "rides": 3,
+      "cyclists": 130,
+      "events": [
+        {
+          "name": "Event 3 - Anniversary Monsoon",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Indoor Legacy",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Decade Indoor",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "06": {
+      "name": "June",
+      "rides": 4,
+      "cyclists": 145,
+      "events": [
+        {
+          "name": "Event 4 - Anniversary Environment",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Decade Green",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Legacy Eco",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Environmental Decade",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "05": {
+      "name": "May",
+      "rides": 4,
+      "cyclists": 140,
+      "events": [
+        {
+          "name": "Event 4 - Decade May",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Anniversary Growth",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Legacy Building",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Milestone Progress",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "04": {
+      "name": "April",
+      "rides": 4,
+      "cyclists": 135,
+      "events": [
+        {
+          "name": "Event 4 - Anniversary Spring",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Decade Planning",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Legacy Preparation",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Milestone Focus",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "03": {
+      "name": "March",
+      "rides": 4,
+      "cyclists": 130,
+      "events": [
+        {
+          "name": "Event 4 - Decade March",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Anniversary Strategy",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Legacy Plan",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Milestone Vision",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "02": {
+      "name": "February",
+      "rides": 4,
+      "cyclists": 125,
+      "events": [
+        {
+          "name": "Event 4 - Anniversary February",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Decade Goal",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Legacy Target",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Milestone Mission",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "01": {
+      "name": "January",
+      "rides": 4,
+      "cyclists": 120,
+      "events": [
+        {
+          "name": "Event 4 - Decade New Year",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Anniversary Resolution",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Legacy Vision",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Milestone Start",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    }
+  }
+}

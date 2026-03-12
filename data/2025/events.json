@@ -1,0 +1,400 @@
+{
+  "year": 2025,
+  "title": "17 Years Legacy",
+  "months": {
+    "12": {
+      "name": "December",
+      "rides": 5,
+      "cyclists": 300,
+      "events": [
+        {
+          "name": "Ride 5 - GoGreen IRP Year End Ride",
+          "url": "",
+          "photos": [
+            "data/2025/12-December/28-Dec-2025 Sunday/IMG-20251228-WA0004.jpg",
+            "data/2025/12-December/28-Dec-2025 Sunday/IMG-20251228-WA0005.jpg",
+            "data/2025/12-December/28-Dec-2025 Sunday/IMG-20251228-WA0014.jpg",
+            "data/2025/12-December/28-Dec-2025 Sunday/IMG-20251228-WA0015.jpg",
+            "data/2025/12-December/28-Dec-2025 Sunday/IMG-20251228-WA0016.jpg"
+          ],
+          "videos": [
+            "data/2025/12-December/28-Dec-2025 Sunday/VID-20251228-WA0045.mp4",
+            "data/2025/12-December/28-Dec-2025 Sunday/VID-20251228-WA0046.mp4"
+          ],
+          "description": "Sunday community ride with great participation and memorable moments"
+        },
+        {
+          "name": "Ride 4 - 24-Dec-2025 Wednesday's ride to send off to GGI family's 2025 YearEndRide",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Ride 3 - 17th Anniversary Celebration",
+          "url": "https://youtu.be/MEbBPBkV_rM?si=-B1o0b1R-rcqTz5v",
+          "photos": [],
+          "description": "",
+          "additionalUrl": "https://drive.google.com/drive/folders/1G30nMM-8f7A0kyYcdw6-KDJsxLUGGiHv"
+        },
+        {
+          "name": "Ride 2 - 14-Dec-2025 Sunday's ride",
+          "url": "https://youtube.com/shorts/gFjqLyykyn8",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Ride 1 - Christmas Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "11": {
+      "name": "November",
+      "rides": 4,
+      "cyclists": 210,
+      "events": [
+        {
+          "name": "Ride 4 - Thanksgiving Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Ride 3 - Winter Prep",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Ride 2 - Air Quality Awareness",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Ride 1 - Diwali Celebration",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "10": {
+      "name": "October",
+      "rides": 4,
+      "cyclists": 195,
+      "events": [
+        {
+          "name": "Event 4 - Community Bonding",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Heritage Tour",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Festival of Lights Prep",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Dussehra Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "09": {
+      "name": "September",
+      "rides": 4,
+      "cyclists": 185,
+      "events": [
+        {
+          "name": "Event 4 - Tour-De-Mysore 2025",
+          "url": "https://www.facebook.com/reel/1532990601217812",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Clean-up Drive",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Ganesh Festival",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Post-Monsoon Revival",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "08": {
+      "name": "August",
+      "rides": 5,
+      "cyclists": 250,
+      "events": [
+        {
+          "name": "Event 5 - Unity Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 4 - Cultural Program",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Flag Hoisting",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Patriotic Route",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Independence Day Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "07": {
+      "name": "July",
+      "rides": 3,
+      "cyclists": 150,
+      "events": [
+        {
+          "name": "Event 3 - Community Meet",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Indoor Training",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Monsoon Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "06": {
+      "name": "June",
+      "rides": 4,
+      "cyclists": 200,
+      "events": [
+        {
+          "name": "Event 4 - Mid-Year Review",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Safety Awareness",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Monsoon Prep",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - World Environment Day",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "05": {
+      "name": "May",
+      "rides": 4,
+      "cyclists": 175,
+      "events": [
+        {
+          "name": "Event 4 - Youth Engagement",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Lake Restoration",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Mother's Day Special",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - May Day Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "04": {
+      "name": "April",
+      "rides": 4,
+      "cyclists": 190,
+      "events": [
+        {
+          "name": "Event 4 - Fitness Challenge",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Community Service",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Summer Prep Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Earth Day Special",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "03": {
+      "name": "March",
+      "rides": 6,
+      "cyclists": 220,
+      "events": [
+        {
+          "name": "Ride01 - 09-Mar-2025 - Vidhana Soudha & Dharmarayaswamy Temple",
+          "url": "rides/09Mar2025_VidhanaSoudha_DharmarayaswamyTemple.html",
+          "photos": [
+            "data/2025/03-March/Ride01_09Mar2025_VidhanaSoudha_DharmarayaswamyTemple/IMG-20260309-WA0000.jpg",
+            "data/2025/03-March/Ride01_09Mar2025_VidhanaSoudha_DharmarayaswamyTemple/IMG-20260309-WA0001.jpg",
+            "data/2025/03-March/Ride01_09Mar2025_VidhanaSoudha_DharmarayaswamyTemple/IMG-20260309-WA0002.jpg",
+            "data/2025/03-March/Ride01_09Mar2025_VidhanaSoudha_DharmarayaswamyTemple/IMG-20260309-WA0003.jpg",
+            "data/2025/03-March/Ride01_09Mar2025_VidhanaSoudha_DharmarayaswamyTemple/IMG-20260309-WA0004.jpg"
+          ],
+          "videos": [],
+          "description": "Ride to Vidhana Soudha & Dharmarayaswamy Temple with breakfast at Gopal Tiffin Room Cubbonpete"
+        },
+        {
+          "name": "Event 5 - Month End Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 4 - Endurance Challenge",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 3 - Tree Plantation",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 2 - Women's Day Special",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Event 1 - Spring Festival",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    },
+    "02": {
+      "name": "February",
+      "rides": 4,
+      "cyclists": 165,
+      "events": [
+        {
+          "name": "Ride01 - 02-Feb-2025 - Endurance Ride to Gundanjanaya Temple",
+          "url": "rides/02Feb2025_EnduranceRide_GundanjanayaTemple.html",
+          "photos": ["IMG_000.jpg","IMG_001.jpg","IMG_002.jpg","IMG_003.jpg","IMG_004.jpg","IMG_005.jpg","IMG_006.jpg","IMG_007.jpg","IMG_008.jpg"],
+          "description": "Endurance ride to Gundanjanaya Temple"
+        },
+        {"name": "Event 4 - Heritage Route", "url": "", "photos": [], "description": ""},
+        {"name": "Event 3 - Lake Cleaning Drive", "url": "", "photos": [], "description": ""},
+        {"name": "Event 2 - Health Awareness", "url": "", "photos": [], "description": ""},
+        {"name": "Event 1 - Valentine Ride", "url": "", "photos": [], "description": ""}
+      ]
+    },
+    "01": {
+      "name": "January",
+      "rides": 4,
+      "cyclists": 180,
+      "events": [
+        {
+          "name": "Ride 4 - Community Outreach Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Ride 3 - Weekend Wellness Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Ride 2 - Republic Day Preparation",
+          "url": "",
+          "photos": [],
+          "description": ""
+        },
+        {
+          "name": "Ride 1 - New Year Kickoff Ride",
+          "url": "",
+          "photos": [],
+          "description": ""
+        }
+      ]
+    }
+  }
+}

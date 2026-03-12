@@ -1,0 +1,199 @@
+{
+  "year": 2026,
+  "title": "18 Years Legacy",
+  "months": {
+    "01": {
+      "name": "January",
+      "rides": 6,
+      "cyclists": 25,
+      "events": [
+        {
+          "name": "Ride 6 - Art Exhibition at Chitrakala Parishath",
+          "url": "art-exhibition-chitrakala.html",
+          "photos": [
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 00000.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 000001.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 000002.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 000003.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 00004.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 00005.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0001.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0002.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0004.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0005.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0008.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0010.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0012.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0014.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0015.jpg",
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Image 0017.jpg"
+          ],
+          "videos": [
+            "data/2026/01-January/Art Exhibition - 15-Jan-2026 - Chitrakala Parishath/Video 00000.mp4"
+          ],
+          "description": "Art Exhibition at Chitrakala Parishath"
+        }
+      ]
+    },
+    "02": {
+      "name": "February",
+      "rides": 4,
+      "cyclists": 10,
+      "events": [
+        {
+          "name": "Ride04 - 22-Feb-2026 - rideToTerraceForest",
+          "url": "rides/22Feb2026_TerraceForest.html",
+          "photos": [
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0000.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0001.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0002.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0003.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0004.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0005.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0006.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0009.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0010.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0011.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0012.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0013.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0014.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0015.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0016.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0017.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0018.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0019.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0020.jpg",
+            "data/2026/02-February/Ride04 - 22-Feb-2026 - rideToTerraceForest/IMG_20260222_0021.jpg"
+          ],
+          "videos": [],
+          "description": "Ride to Terrace Forest"
+        },
+        {
+          "name": "Ride03 - 15-Feb-2026 - Tribute ride to C Madava Rao",
+          "url": "rides/15Feb2026_TributeRideToCMadavaRao.html",
+          "photos": [
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_2026000.png",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_2026002.jpg",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_2026003.jpg",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_2026004.jpg",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_2026005.jpg",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_20260215_075148019.jpg",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_20260215_075210792.jpg",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_20260215_075310614.jpg",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_20260215_075316529.jpg",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_20260215_WA0008.jpg",
+            "data/2026/02-February/Ride03_15Feb2026_TributeRideToCMadavaRao/IMG_20260215_WA1005.jpg"
+          ],
+          "videos": [],
+          "description": "Tribute ride to C Madava Rao"
+        },
+        {
+          "name": "Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon",
+          "url": "ride-feb-2026-hcl-cyclothon.html",
+          "photos": [
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/Image_001.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/Image_002.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/Image_003.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/Image_004.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/Image_005.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/Image_006.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0067.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0068.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0069.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0070.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0071.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0073.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0076.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0078.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0079.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0080.jpg",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/IMG-20260208-WA0082.jpg"
+          ],
+          "videos": [
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/Video_001.mp4",
+            "data/2026/02-February/Ride02 - 08-Feb-2026 - Bengaluru's HCL Cyclothon/Video_002.mp4"
+          ],
+          "description": "Bengaluru's HCL Cyclothon"
+        },
+        {
+          "name": "Ride01 - 01-Feb-2026 - ride to Vidhana Soudha",
+          "url": "ride-feb-2026-vidhana-soudha.html",
+          "photos": [
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 0.jpg",
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 1.jpg",
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 2.jpg",
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 3.jpg",
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 4.jpg",
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 5.jpg",
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 6.jpg",
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 7.jpg",
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 8.jpg"
+          ],
+          "videos": [
+            "data/2026/02-February/Ride01 - 01-Feb-2026 - ride to Vidhana Soudha/GGI 01Febride 5.mp4"
+          ],
+          "description": "Ride to Vidhana Soudha"
+        }
+      ]
+    }
+    },
+    "03": {
+      "name": "March",
+      "rides": 3,
+      "cyclists": 7,
+      "events": [
+        {
+          "name": "Ride02 - 07-Mar-2026 - SafeAthon",
+          "url": "rides/07Mar2026_SafeAthon.html",
+          "photos": [
+            "data/2026/03-March/Ride02_07Mar2026_SafeAthon/IMG-20260307-WA0000.jpg",
+            "data/2026/03-March/Ride02_07Mar2026_SafeAthon/IMG-20260307-WA0001.jpg",
+            "data/2026/03-March/Ride02_07Mar2026_SafeAthon/IMG-20260307-WA0002.jpg",
+            "data/2026/03-March/Ride02_07Mar2026_SafeAthon/IMG-20260307-WA0003.jpg",
+            "data/2026/03-March/Ride02_07Mar2026_SafeAthon/IMG-20260307-WA0010.jpg"
+          ],
+          "videos": [],
+          "description": "Safe-A-Thon Road Safety Ride - Karnataka Transport Dept & Bengaluru Traffic Police"
+        },
+        {
+          "name": "Ride03 - 08-Mar-2026 - GreenRide WomensDay",
+          "url": "rides/08Mar2026_GreenRide_WomensDay.html",
+          "photos": [
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0000.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0001.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0002.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0006.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0010.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0011.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0012.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0014.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0015.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0017.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0031.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0032.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0036.jpg",
+            "data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260310-WA0011.jpg"
+          ],
+          "videos": [],
+          "description": "Green Ride for International Women's Day 2026"
+        },
+        {
+          "name": "Ride01 - 01-Mar-2026 - Plantation Tribute",
+          "url": "rides/01Mar2026_PlantationTribute.html",
+          "photos": [
+            "data/2026/03-March/Ride01_01Mar2026_PlantationTribute/IMG-20260300.jpg",
+            "data/2026/03-March/Ride01_01Mar2026_PlantationTribute/IMG-20260301.jpg",
+            "data/2026/03-March/Ride01_01Mar2026_PlantationTribute/IMG-20260302.jpg",
+            "data/2026/03-March/Ride01_01Mar2026_PlantationTribute/IMG-20260303.jpg",
+            "data/2026/03-March/Ride01_01Mar2026_PlantationTribute/IMG-20260304.jpg",
+            "data/2026/03-March/Ride01_01Mar2026_PlantationTribute/IMG-20260305.jpg",
+            "data/2026/03-March/Ride01_01Mar2026_PlantationTribute/IMG-20260308.jpg",
+            "data/2026/03-March/Ride01_01Mar2026_PlantationTribute/IMG-20260309.jpg"
+          ],
+          "videos": [],
+          "description": "Plantation Tribute to C.Madhav Rao & C.Yadhav Rao at GoGreen Community Farm Chikkaballapur"
+        }
+      ]
+    }
+  }
+}

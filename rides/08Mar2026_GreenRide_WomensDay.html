@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoGreenIn - Green Ride for Women's Day - March 2026</title>
+    <meta property="og:title" content="GoGreenIn - Green Ride for International Women's Day 2026">
+    <meta property="og:description" content="GoGreenIn celebrates International Women's Day 2026 with a special green ride, continuing our long tradition of supporting and empowering women in cycling.">
+    <meta property="og:image" content="https://gogreenin.org/data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0000.jpg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://gogreenin.org/data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0000.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root{--primary:#00ff88;--secondary:#ff6b35;--dark:#0a0a0a;--light:#ffffff}
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'Inter',sans-serif;background:var(--dark);color:var(--light);line-height:1.6}
+        .header{background:rgba(10,10,10,0.95);padding:20px 0;border-bottom:1px solid rgba(0,255,136,0.2)}
+        .header-content{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;justify-content:space-between;align-items:center}
+        .logo{display:flex;align-items:center;gap:10px}
+        .logo img{width:40px;height:40px}
+        .back-btn{background:var(--primary);color:var(--dark);padding:10px 20px;border:none;border-radius:5px;text-decoration:none;font-weight:600}
+        .container{max-width:1200px;margin:0 auto;padding:40px 20px}
+        .ride-header{text-align:center;margin-bottom:40px}
+        .ride-title{font-size:2.5rem;margin-bottom:10px;color:var(--primary)}
+        .ride-date{font-size:1.2rem;opacity:0.8}
+        .ride-description{background:rgba(255,255,255,0.05);padding:20px;border-radius:10px;margin-bottom:40px;line-height:1.8}
+        .ride-description h3{color:var(--primary);margin-bottom:15px}
+        .ride-description p{margin-bottom:10px}
+        .media-section{margin-bottom:40px}
+        .section-title{font-size:1.8rem;margin-bottom:20px;color:var(--primary)}
+        .media-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+        .media-item{background:rgba(255,255,255,0.05);border-radius:10px;overflow:hidden;cursor:pointer;transition:transform 0.3s ease}
+        .media-item:hover{transform:scale(1.05)}
+        .media-item img{width:100%;height:200px;object-fit:cover}
+        .fullscreen-modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:1000;justify-content:center;align-items:center}
+        .fullscreen-content{max-width:90%;max-height:90%}
+        .fullscreen-content img{width:100%;height:auto;max-height:90vh;object-fit:contain}
+        .close-btn{position:absolute;top:20px;right:30px;color:white;font-size:40px;cursor:pointer}
+        @media (max-width:768px){.ride-title{font-size:1.8rem}.media-grid{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-content">
+            <div class="logo"><img src="../assets/images/GGI_logo.png" alt="GoGreenIn"><span>GoGreenIn</span></div>
+            <a href="../index.html" class="back-btn">← Back to Home</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="ride-header">
+            <h1 class="ride-title">Green Ride for Women's Day 💚♀️</h1>
+            <p class="ride-date">Sunday, 08-Mar-2026 | International Women's Day</p>
+        </div>
+
+        <div class="ride-description">
+            <h3>Celebrating Women, Celebrating Green 🌱</h3>
+            <p>At GoGreenIn, supporting International Women's Day is not new to us — it is a tradition we have proudly carried for years. Every March 8th, we take to the roads not just to cycle, but to celebrate the strength, spirit, and contribution of women in our community and beyond.</p>
+
+            <p>This year in 2026, we once again came together as the GoGreen family to ride in honor of International Women's Day. Our women cyclists led the way, reminding us that the road to a greener, more equal world is one we ride together.</p>
+
+            <p>From our earliest rides to today, women have been at the heart of the GoGreenIn movement — as riders, leaders, and changemakers. We are proud to stand with them, pedal with them, and celebrate them — not just on this day, but every day.</p>
+
+            <p style="margin-top:15px;color:var(--primary);font-weight:600;">Here's to every woman who has ever clipped in, geared up, and chosen to be the change. 🚴‍♀️💚</p>
+        </div>
+
+        <div class="media-section">
+            <h2 class="section-title">Photos</h2>
+            <div class="media-grid" id="photosGrid"><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0000.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0001.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0002.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0006.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0010.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0011.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0012.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0014.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0015.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0017.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0031.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0032.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260308-WA0036.jpg" onclick="openFullscreen(this.src)"></div><div class="media-item"><img src="../data/2026/03-March/Ride03_08Mar2026_GreenRide_WomensDay/IMG-20260310-WA0011.jpg" onclick="openFullscreen(this.src)"></div></div>
+        </div>
+    </div>
+    <div class="fullscreen-modal" id="fullscreenModal">
+        <span class="close-btn" onclick="closeFullscreen()">&times;</span>
+        <div class="fullscreen-content" id="fullscreenContent"></div>
+    </div>
+    <script>
+        function openFullscreen(src){const modal=document.getElementById('fullscreenModal');const content=document.getElementById('fullscreenContent');content.innerHTML=`<img src="${src}" alt="Fullscreen Image">`;modal.style.display='flex'}
+        function closeFullscreen(){document.getElementById('fullscreenModal').style.display='none'}
+        document.getElementById('fullscreenModal').addEventListener('click',function(e){if(e.target===this){closeFullscreen()}});
+    </script>
+</body>
+</html>

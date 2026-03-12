@@ -105,7 +105,7 @@ function toggleMobileMenu() {
 
 // Timeline navigation
 function scrollTimeline(direction) {
-    const track = document.getElementById('timelineTrack');
+    const track = document.querySelector('.timeline-track');
     if (!track) return;
     
     const scrollAmount = 350;

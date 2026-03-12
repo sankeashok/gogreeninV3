@@ -1,20 +1,27 @@
-/* Modern GoGreenIn CSS */
+/* Modern GoGreenIn CSS - Dark Mode */
 :root {
-    --primary: #10b981;
-    --primary-dark: #059669;
-    --secondary: #f97316;
-    --dark: #0f172a;
-    --dark-light: #1e293b;
-    --light: #f8fafc;
-    --gray: #64748b;
-    --white: #ffffff;
+    /* Dark Theme Colors - As per GGI_redesign2.txt */
+    --primary-bg: #0B0F0D;
+    --secondary-bg: #111827;
+    --card-bg: #1F2937;
     
+    /* Brand Colors (Eco Theme) */
+    --primary-green: #22C55E;
+    --forest-green: #15803D;
+    --accent-orange: #F97316;
+    
+    /* Text Colors */
+    --text-primary: #F9FAFB;
+    --text-secondary: #D1D5DB;
+    --text-muted: #9CA3AF;
+    
+    --white: #ffffff;
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     
-    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
-    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
-    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.6);
     
     --radius-sm: 8px;
     --radius-md: 12px;
@@ -36,8 +43,8 @@ html {
 
 body {
     font-family: var(--font-sans);
-    color: var(--dark);
-    background: var(--white);
+    color: var(--text-primary);
+    background: var(--primary-bg);
     line-height: 1.6;
     overflow-x: hidden;
 }
@@ -66,9 +73,9 @@ a {
     left: 0;
     right: 0;
     z-index: 1000;
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(11, 15, 13, 0.95);
     backdrop-filter: blur(10px);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid rgba(34, 197, 94, 0.2);
     transition: var(--transition);
 }
 
@@ -91,6 +98,7 @@ a {
     gap: 12px;
     font-weight: 700;
     font-size: 20px;
+    color: var(--text-primary);
 }
 
 .nav-logo img {
@@ -108,6 +116,7 @@ a {
     font-weight: 500;
     transition: var(--transition);
     position: relative;
+    color: var(--text-primary);
 }
 
 .nav-links a::after {
@@ -117,7 +126,7 @@ a {
     left: 0;
     width: 0;
     height: 2px;
-    background: var(--primary);
+    background: var(--primary-green);
     transition: var(--transition);
 }
 
@@ -126,7 +135,7 @@ a {
 }
 
 .nav-cta {
-    background: var(--primary);
+    background: var(--primary-green);
     color: var(--white);
     padding: 12px 24px;
     border-radius: var(--radius-lg);
@@ -135,9 +144,9 @@ a {
 }
 
 .nav-cta:hover {
-    background: var(--primary-dark);
+    background: var(--forest-green);
     transform: translateY(-2px);
-    box-shadow: var(--shadow-lg);
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4);
 }
 
 .nav-toggle {
@@ -152,7 +161,7 @@ a {
 .nav-toggle span {
     width: 24px;
     height: 2px;
-    background: var(--dark);
+    background: var(--text-primary);
     transition: var(--transition);
 }
 
@@ -173,7 +182,7 @@ a {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    background: linear-gradient(135deg, var(--primary-bg) 0%, var(--secondary-bg) 100%);
     z-index: 0;
 }
 
@@ -183,7 +192,7 @@ a {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, transparent 100%);
+    background: linear-gradient(135deg, rgba(34, 197, 94, 0.1) 0%, transparent 100%);
 }
 
 .hero-content {
@@ -228,11 +237,11 @@ a {
 }
 
 .highlight {
-    color: var(--primary);
+    color: var(--primary-green);
 }
 
 .highlight-alt {
-    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    background: linear-gradient(135deg, var(--primary-green) 0%, var(--accent-orange) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -253,7 +262,7 @@ a {
 }
 
 .btn-primary {
-    background: var(--primary);
+    background: var(--primary-green);
     color: var(--white);
     padding: 16px 32px;
     border-radius: var(--radius-lg);
@@ -263,9 +272,9 @@ a {
 }
 
 .btn-primary:hover {
-    background: var(--primary-dark);
+    background: var(--forest-green);
     transform: translateY(-2px);
-    box-shadow: 0 20px 40px rgba(16, 185, 129, 0.4);
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.5);
 }
 
 .btn-secondary {
@@ -299,7 +308,7 @@ a {
 .stat-number {
     font-size: 48px;
     font-weight: 800;
-    color: var(--primary);
+    color: var(--primary-green);
     line-height: 1;
 }
 
@@ -360,12 +369,12 @@ section {
 
 .section-subtitle {
     font-size: 20px;
-    color: var(--gray);
+    color: var(--text-muted);
 }
 
 /* Impact Section */
 .impact-section {
-    background: linear-gradient(135deg, var(--light) 0%, var(--white) 100%);
+    background: var(--secondary-bg);
 }
 
 .impact-grid {
@@ -375,18 +384,18 @@ section {
 }
 
 .impact-card {
-    background: var(--white);
+    background: var(--card-bg);
     padding: 40px 32px;
     border-radius: var(--radius-xl);
     text-align: center;
     box-shadow: var(--shadow-lg);
     transition: var(--transition);
-    border: 1px solid rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(34, 197, 94, 0.2);
 }
 
 .impact-card:hover {
     transform: translateY(-8px);
-    box-shadow: var(--shadow-xl);
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.3);
 }
 
 .impact-icon {
@@ -397,13 +406,13 @@ section {
 .impact-number {
     font-size: 56px;
     font-weight: 800;
-    color: var(--primary);
+    color: var(--primary-green);
     line-height: 1;
 }
 
 .impact-unit {
     font-size: 24px;
-    color: var(--gray);
+    color: var(--text-muted);
     margin-top: 4px;
 }
 
@@ -415,10 +424,14 @@ section {
 
 .impact-desc {
     font-size: 14px;
-    color: var(--gray);
+    color: var(--text-muted);
 }
 
 /* Community Section */
+.community-section {
+    background: var(--primary-bg);
+}
+
 .community-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -426,11 +439,12 @@ section {
 }
 
 .community-card {
-    background: var(--white);
+    background: var(--card-bg);
     border-radius: var(--radius-xl);
     overflow: hidden;
     box-shadow: var(--shadow-lg);
     transition: var(--transition);
+    border: 1px solid rgba(34, 197, 94, 0.2);
 }
 
 .community-card:hover {
@@ -459,7 +473,7 @@ section {
     position: absolute;
     top: 16px;
     right: 16px;
-    background: var(--primary);
+    background: var(--primary-green);
     color: var(--white);
     padding: 6px 16px;
     border-radius: 50px;
@@ -476,26 +490,27 @@ section {
     font-size: 24px;
     font-weight: 700;
     margin-bottom: 12px;
+    color: var(--text-primary);
 }
 
 .card-content p {
-    color: var(--gray);
+    color: var(--text-secondary);
     margin-bottom: 16px;
 }
 
 .card-link {
-    color: var(--primary);
+    color: var(--primary-green);
     font-weight: 600;
     transition: var(--transition);
 }
 
 .card-link:hover {
-    color: var(--primary-dark);
+    color: var(--forest-green);
 }
 
 /* Journey Timeline */
 .journey-section {
-    background: var(--dark);
+    background: var(--primary-bg);
     color: var(--white);
 }
 
@@ -529,19 +544,21 @@ section {
 .timeline-year {
     font-size: 32px;
     font-weight: 800;
-    color: var(--primary);
+    color: var(--primary-green);
     margin-bottom: 16px;
 }
 
 .timeline-card {
-    background: var(--dark-light);
+    background: var(--card-bg);
     border-radius: var(--radius-lg);
     padding: 32px 24px;
     transition: var(--transition);
+    border: 1px solid rgba(34, 197, 94, 0.1);
 }
 
 .timeline-card:hover {
     transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.2);
 }
 
 .timeline-icon {
@@ -556,7 +573,38 @@ section {
 
 .timeline-card p {
     font-size: 14px;
-    color: var(--gray);
+    color: var(--text-secondary);
+}
+
+/* Timeline Stats */
+.timeline-stats {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.timeline-stat {
+    text-align: center;
+}
+
+.timeline-stat .stat-value {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-green);
+    line-height: 1;
+}
+
+.timeline-stat .stat-label {
+    display: block;
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
 }
 
 .timeline-nav {
@@ -567,7 +615,7 @@ section {
 }
 
 .timeline-btn {
-    background: var(--primary);
+    background: var(--primary-green);
     color: var(--white);
     border: none;
     width: 48px;
@@ -579,13 +627,14 @@ section {
 }
 
 .timeline-btn:hover {
-    background: var(--primary-dark);
+    background: var(--forest-green);
     transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4);
 }
 
 /* Events Section */
 .events-section {
-    background: var(--light);
+    background: var(--secondary-bg);
 }
 
 .events-grid {
@@ -595,16 +644,17 @@ section {
 }
 
 .event-card {
-    background: var(--white);
+    background: var(--card-bg);
     border-radius: var(--radius-xl);
     overflow: hidden;
     box-shadow: var(--shadow-lg);
     transition: var(--transition);
+    border: 1px solid rgba(34, 197, 94, 0.2);
 }
 
 .event-card:hover {
     transform: translateY(-8px);
-    box-shadow: var(--shadow-xl);
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.3);
 }
 
 .event-image {
@@ -628,7 +678,7 @@ section {
     position: absolute;
     top: 16px;
     left: 16px;
-    background: var(--primary);
+    background: var(--primary-green);
     color: var(--white);
     padding: 8px 16px;
     border-radius: var(--radius-md);
@@ -644,10 +694,11 @@ section {
     font-size: 20px;
     font-weight: 700;
     margin-bottom: 8px;
+    color: var(--text-primary);
 }
 
 .event-content p {
-    color: var(--gray);
+    color: var(--text-secondary);
     margin-bottom: 16px;
 }
 
@@ -655,10 +706,24 @@ section {
     display: flex;
     gap: 16px;
     font-size: 14px;
-    color: var(--gray);
+    color: var(--text-muted);
+}
+
+.event-link {
+    color: var(--primary-green);
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.event-link:hover {
+    color: var(--forest-green);
 }
 
 /* Video Section */
+.video-section {
+    background: var(--primary-bg);
+}
+
 .video-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
@@ -694,7 +759,7 @@ section {
     transform: translate(-50%, -50%);
     width: 80px;
     height: 80px;
-    background: rgba(16, 185, 129, 0.9);
+    background: rgba(34, 197, 94, 0.9);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -705,22 +770,24 @@ section {
 }
 
 .video-thumbnail:hover .play-btn {
-    background: var(--primary);
+    background: var(--primary-green);
     transform: translate(-50%, -50%) scale(1.1);
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.6);
 }
 
 .video-card h3 {
     font-size: 20px;
     margin: 16px 0 8px;
+    color: var(--text-primary);
 }
 
 .video-card p {
-    color: var(--gray);
+    color: var(--text-secondary);
 }
 
 /* Testimonials */
 .testimonials-section {
-    background: var(--light);
+    background: var(--secondary-bg);
 }
 
 .testimonials-grid {
@@ -730,20 +797,21 @@ section {
 }
 
 .testimonial-card {
-    background: var(--white);
+    background: var(--card-bg);
     padding: 32px;
     border-radius: var(--radius-xl);
     box-shadow: var(--shadow-lg);
     transition: var(--transition);
+    border: 1px solid rgba(34, 197, 94, 0.2);
 }
 
 .testimonial-card:hover {
     transform: translateY(-8px);
-    box-shadow: var(--shadow-xl);
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.3);
 }
 
 .testimonial-stars {
-    color: var(--secondary);
+    color: var(--accent-orange);
     font-size: 20px;
     margin-bottom: 16px;
 }
@@ -752,7 +820,7 @@ section {
     font-size: 16px;
     line-height: 1.6;
     margin-bottom: 24px;
-    color: var(--dark);
+    color: var(--text-primary);
 }
 
 .testimonial-author {
@@ -765,7 +833,7 @@ section {
     width: 56px;
     height: 56px;
     border-radius: 50%;
-    background: var(--primary);
+    background: var(--primary-green);
     color: var(--white);
     display: flex;
     align-items: center;
@@ -777,16 +845,17 @@ section {
 .testimonial-author h4 {
     font-size: 16px;
     font-weight: 600;
+    color: var(--text-primary);
 }
 
 .testimonial-author span {
     font-size: 14px;
-    color: var(--gray);
+    color: var(--text-muted);
 }
 
 /* CTA Section */
 .cta-section {
-    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    background: linear-gradient(135deg, var(--primary-green) 0%, var(--forest-green) 100%);
     color: var(--white);
     text-align: center;
 }
@@ -812,18 +881,20 @@ section {
 
 .cta-section .btn-primary {
     background: var(--white);
-    color: var(--primary);
+    color: var(--primary-green);
 }
 
 .cta-section .btn-primary:hover {
-    background: var(--light);
+    background: var(--text-primary);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
 }
 
 /* Footer */
 .footer {
-    background: var(--dark);
+    background: var(--primary-bg);
     color: var(--white);
     padding: 60px 0 24px;
+    border-top: 1px solid rgba(34, 197, 94, 0.1);
 }
 
 .footer-grid {
@@ -839,19 +910,19 @@ section {
 }
 
 .footer-col p {
-    color: var(--gray);
+    color: var(--text-secondary);
     margin-bottom: 12px;
 }
 
 .footer-col a {
     display: block;
-    color: var(--gray);
+    color: var(--text-secondary);
     margin-bottom: 12px;
     transition: var(--transition);
 }
 
 .footer-col a:hover {
-    color: var(--primary);
+    color: var(--primary-green);
 }
 
 .social-links {
@@ -865,7 +936,7 @@ section {
     text-align: center;
     padding-top: 24px;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
-    color: var(--gray);
+    color: var(--text-muted);
 }
 
 /* Responsive */

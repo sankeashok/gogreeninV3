@@ -1,0 +1,518 @@
+/* Dark Mode Overlay for GoGreenIn Production Site */
+/* As per GGI_redesign2.txt requirements */
+
+:root {
+    /* Dark Theme Colors */
+    --primary-bg: #0B0F0D !important;
+    --secondary-bg: #111827 !important;
+    --card-bg: #1F2937 !important;
+    
+    /* Brand Colors */
+    --primary-green: #22C55E !important;
+    --forest-green: #15803D !important;
+    --accent-orange: #F97316 !important;
+    
+    /* Text Colors */
+    --text-primary: #F9FAFB !important;
+    --text-secondary: #D1D5DB !important;
+    --text-muted: #9CA3AF !important;
+}
+
+/* Global Dark Mode */
+body {
+    background: var(--primary-bg) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Top Bar */
+.top-bar {
+    background: var(--primary-bg) !important;
+    border-bottom: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.brand {
+    color: var(--text-primary) !important;
+}
+
+.gallery-link, .nav-link {
+    color: var(--text-secondary) !important;
+}
+
+.gallery-link:hover, .nav-link:hover {
+    color: var(--primary-green) !important;
+}
+
+.join-btn-compact, .ride-btn-compact {
+    background: var(--primary-green) !important;
+    color: white !important;
+}
+
+.join-btn-compact:hover, .ride-btn-compact:hover {
+    background: var(--forest-green) !important;
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4) !important;
+}
+
+.construction-bar {
+    background: var(--secondary-bg) !important;
+    color: var(--accent-orange) !important;
+}
+
+/* Hero Section */
+.main-hero {
+    background: var(--primary-bg) !important;
+}
+
+.hero-text h1 {
+    color: var(--text-primary) !important;
+}
+
+.hero-text p {
+    color: var(--text-secondary) !important;
+}
+
+.highlight {
+    color: var(--primary-green) !important;
+}
+
+.badge {
+    background: var(--card-bg) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid rgba(34, 197, 94, 0.3) !important;
+}
+
+/* Videos Section */
+.videos-section {
+    background: var(--secondary-bg) !important;
+}
+
+.videos-section h2 {
+    color: var(--text-primary) !important;
+}
+
+.video-card {
+    background: var(--card-bg) !important;
+    border: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.video-card:hover {
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.3) !important;
+}
+
+.video-card h3 {
+    color: var(--text-primary) !important;
+}
+
+.video-card p {
+    color: var(--text-secondary) !important;
+}
+
+.play-button {
+    background: rgba(34, 197, 94, 0.9) !important;
+}
+
+/* Journey Timeline */
+.journey-timeline {
+    background: var(--primary-bg) !important;
+}
+
+.journey-timeline h2 {
+    color: var(--text-primary) !important;
+}
+
+.timeline-item {
+    background: var(--card-bg) !important;
+    border: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.timeline-item:hover {
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.3) !important;
+}
+
+.timeline-content .year {
+    color: var(--primary-green) !important;
+}
+
+.timeline-content h3 {
+    color: var(--text-primary) !important;
+}
+
+.timeline-content p {
+    color: var(--text-secondary) !important;
+}
+
+.year-events {
+    background: var(--secondary-bg) !important;
+}
+
+.event-item {
+    color: var(--text-secondary) !important;
+    border-left: 2px solid var(--primary-green) !important;
+}
+
+/* Events Gallery */
+.events-gallery {
+    background: var(--secondary-bg) !important;
+}
+
+.gallery-header h2 {
+    color: var(--text-primary) !important;
+}
+
+.gallery-toggle {
+    background: var(--primary-green) !important;
+    color: white !important;
+}
+
+.gallery-toggle:hover {
+    background: var(--forest-green) !important;
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4) !important;
+}
+
+.filter-btn {
+    background: var(--card-bg) !important;
+    color: var(--text-secondary) !important;
+    border: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: var(--primary-green) !important;
+    color: white !important;
+}
+
+.year-title {
+    color: var(--primary-green) !important;
+}
+
+.event-card {
+    background: var(--card-bg) !important;
+    border: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.event-card:hover {
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.3) !important;
+}
+
+.event-card h4 {
+    color: var(--text-primary) !important;
+}
+
+.event-card p {
+    color: var(--text-secondary) !important;
+}
+
+.event-link {
+    color: var(--primary-green) !important;
+}
+
+.event-link:hover {
+    color: var(--forest-green) !important;
+}
+
+.upload-section {
+    background: var(--card-bg) !important;
+}
+
+.upload-section h3 {
+    color: var(--text-primary) !important;
+}
+
+.upload-section p {
+    color: var(--text-secondary) !important;
+}
+
+.upload-btn {
+    background: var(--primary-green) !important;
+    color: white !important;
+}
+
+.upload-btn:hover {
+    background: var(--forest-green) !important;
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4) !important;
+}
+
+/* Activities Section */
+.activities {
+    background: var(--primary-bg) !important;
+}
+
+.activities h2 {
+    color: var(--text-primary) !important;
+}
+
+.activity-card {
+    background: var(--card-bg) !important;
+    border: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.activity-card:hover {
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.3) !important;
+}
+
+.activity-card h3 {
+    color: var(--text-primary) !important;
+}
+
+.activity-card p {
+    color: var(--text-secondary) !important;
+}
+
+/* Impact Section */
+.impact {
+    background: var(--secondary-bg) !important;
+}
+
+.impact h2 {
+    color: var(--text-primary) !important;
+}
+
+.impact-item {
+    background: var(--card-bg) !important;
+    border: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.impact-item:hover {
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.3) !important;
+}
+
+.impact-number {
+    color: var(--primary-green) !important;
+}
+
+.impact-label {
+    color: var(--text-secondary) !important;
+}
+
+/* Testimonials */
+.testimonials-section {
+    background: var(--primary-bg) !important;
+}
+
+.testimonials-header h2 {
+    color: var(--text-primary) !important;
+}
+
+.testimonials-header p {
+    color: var(--text-secondary) !important;
+}
+
+.testimonial-card {
+    background: var(--card-bg) !important;
+    border: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.testimonial-card:hover {
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.3) !important;
+}
+
+.testimonial-card p {
+    color: var(--text-primary) !important;
+}
+
+.testimonial-author h4 {
+    color: var(--text-primary) !important;
+}
+
+.testimonial-author span {
+    color: var(--text-muted) !important;
+}
+
+.testimonial-rating .star {
+    color: var(--accent-orange) !important;
+}
+
+/* Newsletter Section */
+.newsletter-section {
+    background: linear-gradient(135deg, var(--primary-green) 0%, var(--forest-green) 100%) !important;
+}
+
+.newsletter-content h2 {
+    color: white !important;
+}
+
+.newsletter-content p {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.newsletter-btn {
+    background: white !important;
+    color: var(--primary-green) !important;
+}
+
+.newsletter-btn:hover {
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Social Media Sections */
+.instagram-section, .facebook-grid-section, .latest-updates {
+    background: var(--secondary-bg) !important;
+}
+
+.social-title, .facebook-grid-title {
+    color: var(--text-primary) !important;
+}
+
+.social-subtitle, .facebook-grid-subtitle {
+    color: var(--primary-green) !important;
+}
+
+.instagram-header {
+    background: var(--card-bg) !important;
+    border: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.instagram-header h3 {
+    color: var(--text-primary) !important;
+}
+
+.instagram-header p {
+    color: var(--text-secondary) !important;
+}
+
+.instagram-follow-btn-header {
+    background: var(--primary-green) !important;
+    color: white !important;
+}
+
+.instagram-follow-btn-header:hover {
+    background: var(--forest-green) !important;
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4) !important;
+}
+
+/* Final CTA */
+.final-cta {
+    background: var(--primary-bg) !important;
+}
+
+.final-cta h2 {
+    color: var(--text-primary) !important;
+}
+
+.final-cta p {
+    color: var(--text-secondary) !important;
+}
+
+.cta-primary {
+    background: var(--primary-green) !important;
+    color: white !important;
+}
+
+.cta-primary:hover {
+    background: var(--forest-green) !important;
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.5) !important;
+}
+
+.cta-secondary {
+    background: var(--card-bg) !important;
+    color: var(--text-primary) !important;
+    border: 2px solid var(--primary-green) !important;
+}
+
+.cta-secondary:hover {
+    background: var(--primary-green) !important;
+    color: white !important;
+}
+
+/* Footer */
+.footer {
+    background: var(--primary-bg) !important;
+    border-top: 1px solid rgba(34, 197, 94, 0.2) !important;
+}
+
+.footer-info p {
+    color: var(--text-secondary) !important;
+}
+
+.footer-links a {
+    color: var(--text-secondary) !important;
+}
+
+.footer-links a:hover {
+    color: var(--primary-green) !important;
+}
+
+.footer-bottom p {
+    color: var(--text-muted) !important;
+}
+
+/* Modals */
+.modal-content, .newsletter-modal-content {
+    background: var(--card-bg) !important;
+    border: 1px solid rgba(34, 197, 94, 0.3) !important;
+}
+
+.modal-header h2, .newsletter-modal-header h2 {
+    color: var(--text-primary) !important;
+}
+
+.modal-body p, .newsletter-modal-body p {
+    color: var(--text-secondary) !important;
+}
+
+.close, .newsletter-close {
+    color: var(--text-primary) !important;
+}
+
+.close:hover, .newsletter-close:hover {
+    color: var(--primary-green) !important;
+}
+
+.modal-btn {
+    background: var(--primary-green) !important;
+    color: white !important;
+}
+
+.modal-btn:hover {
+    background: var(--forest-green) !important;
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4) !important;
+}
+
+/* Form Elements */
+input, select, textarea {
+    background: var(--secondary-bg) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid rgba(34, 197, 94, 0.3) !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--primary-green) !important;
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.3) !important;
+}
+
+label {
+    color: var(--text-primary) !important;
+}
+
+/* Buttons */
+button {
+    background: var(--primary-green) !important;
+    color: white !important;
+}
+
+button:hover {
+    background: var(--forest-green) !important;
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4) !important;
+}
+
+/* Links */
+a {
+    color: var(--primary-green) !important;
+}
+
+a:hover {
+    color: var(--forest-green) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+    background: var(--primary-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-green);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--forest-green);
+}

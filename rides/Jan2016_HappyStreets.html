@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Streets Events by Times Of India - GoGreenIn</title>
+    <link rel="stylesheet" href="../assets/css/styles-reimagined-v2.css">
+    <style>
+        body { background: #0a0a0a; color: #fff; font-family: 'Inter', sans-serif; margin: 0; padding: 0; }
+        .ride-header { background: linear-gradient(135deg, #00ff88 0%, #00cc6a 100%); padding: 60px 20px; text-align: center; }
+        .ride-header h1 { font-size: 2.5rem; margin: 0 0 10px 0; }
+        .ride-header .date { font-size: 1.2rem; opacity: 0.9; }
+        .back-btn { position: fixed; top: 20px; left: 20px; background: rgba(0,255,136,0.2); padding: 10px 20px; border-radius: 8px; text-decoration: none; color: #00ff88; z-index: 1000; }
+        .back-btn:hover { background: rgba(0,255,136,0.3); }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; padding: 40px 20px; max-width: 1400px; margin: 0 auto; }
+        .gallery img { width: 100%; height: 300px; object-fit: cover; border-radius: 12px; cursor: pointer; transition: transform 0.3s; }
+        .gallery img:hover { transform: scale(1.05); }
+        .fullscreen-viewer { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); z-index: 2000; justify-content: center; align-items: center; }
+        .fullscreen-viewer img { max-width: 90%; max-height: 90%; }
+        .close-btn { position: absolute; top: 20px; right: 40px; color: #fff; font-size: 40px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <a href="../index.html" class="back-btn">← Back to Timeline</a>
+    
+    <div class="ride-header">
+        <h1>Ride05 - Happy Streets Events by Times Of India 🚴</h1>
+        <p class="date">January 2016</p>
+    </div>
+
+    <div class="gallery" id="photoGallery">
+        <img src="../data/2016/01-January/Ride05 - Happy Streets events by Times Of India/IMG-20260131-WA0002.jpg" alt="Photo 1" onclick="openFullscreen(this.src)">
+        <img src="../data/2016/01-January/Ride05 - Happy Streets events by Times Of India/IMG-20260131-WA0003.jpg" alt="Photo 2" onclick="openFullscreen(this.src)">
+        <img src="../data/2016/01-January/Ride05 - Happy Streets events by Times Of India/IMG-20260131-WA0004.jpg" alt="Photo 3" onclick="openFullscreen(this.src)">
+        <img src="../data/2016/01-January/Ride05 - Happy Streets events by Times Of India/IMG-20260131-WA0005.jpg" alt="Photo 4" onclick="openFullscreen(this.src)">
+        <img src="../data/2016/01-January/Ride05 - Happy Streets events by Times Of India/IMG-20260131-WA0006.jpg" alt="Photo 5" onclick="openFullscreen(this.src)">
+    </div>
+
+    <div class="fullscreen-viewer" id="fullscreenViewer" onclick="closeFullscreen()">
+        <span class="close-btn" onclick="closeFullscreen()">×</span>
+        <img id="fullscreenImage" src="" alt="Fullscreen">
+    </div>
+
+    <script>
+        function openFullscreen(src) {
+            document.getElementById('fullscreenImage').src = src;
+            document.getElementById('fullscreenViewer').style.display = 'flex';
+        }
+        function closeFullscreen() {
+            document.getElementById('fullscreenViewer').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
